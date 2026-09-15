@@ -73,7 +73,7 @@ Extras 与 LSP 信息分别使用 `:LazyExtras`、`:checkhealth vim.lsp`；底�
 
 内容搜索与启动页 `g` 共用项目根目录；原生 `/` 用于文件内搜索。
 `<leader>r` 恢复最近一次 fzf-lua 选择器，不是搜索历史列表。
-跨文件替换不再提供快捷键；原生 `:s`、`:%s` 和 `:GrugFar` 命令仍可使用。
+跨文件搜索替换插件已禁用，`<leader>sr`、`:GrugFar` 和 `:GrugFarWithin` 不再提供；当前文件替换使用原生 `:s` 或 `:%s`。
 
 `<leader>n` 查看 Noice 收集的全部消息并进入文本分屏，可搜索、选择并复制多行报错。
 普通消息、错误和通知允许混排；通知仍正常弹出，终端等独立输出不在此列表。
@@ -275,6 +275,7 @@ Neovim 内的 DAP 调试已移除，程序调试使用其他编辑器。Snacks �
 | <code>n</code>              | nxo  | 下一个搜索结果                 | 通用             | 运行时映射 |
 | <code>p</code>              | n    | 粘贴到光标后                   | 通用             | 运行时映射 |
 | <code>p</code>              | x    | 替换选区（保留复制内容）       | 通用             | 运行时映射 |
+| <code>P</code>              | x    | 替换选区（收取被替换内容）     | 通用             | Yanky |
 | <code>t</code>              | nxo  | 向前查找到目标字符之前         | 通用             | 运行时映射 |
 | <code>w</code>              | nxo  | 下一个词首（中文分词）         | 中文分词文件类型 | jieba.vim  |
 | <code>y</code>              | nx   | 复制文本                       | 通用             | 运行时映射 |

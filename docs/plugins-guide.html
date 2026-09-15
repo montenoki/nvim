@@ -2332,60 +2332,10 @@
             </p>
             <p class="revision">LOCK 40aedd8a68c7</p>
           </article>
-          <article
-            class="plugin"
-            id="plugin-grug-far-nvim"
-            data-plugin="grug-far.nvim"
-          >
-            <header class="plugin-heading">
-              <h3>grug-far.nvim</h3>
-              <div>
-                <span class="badge">功能增强</span
-                ><span class="state">已启用 · 可按需加载</span>
-              </div>
-            </header>
-            <p class="feature">
-              项目级搜索与替换，先查看命中，再批量更新文件。
-            </p>
-            <div class="entry-grid">
-              <div>
-                <h4>什么时候用</h4>
-                <p>变量名之外的文本批量替换，例如修改多篇文档的 URL。</p>
-                <h4>如何使用</h4>
-                <ol>
-                  <li>按 <code>&lt;leader&gt;sr</code> 打开界面。</li>
-                  <li>填写 Search、Replace、Files Filter，先核对结果。</li>
-                  <li>
-                    界面普通模式按
-                    <code>&lt;localleader&gt;r</code> 执行替换，本配置就是
-                    <code>空格 r</code>。
-                  </li>
-                </ol>
-              </div>
-              <div class="config-note">
-                <h4>你的配置</h4>
-                <p>
-                  继承 LazyVim 配置，默认使用 rg；可视模式入口可带入选中文本。
-                </p>
-                <h4>使用边界</h4>
-                <p>
-                  替换会改文件；先缩小 Files Filter 并核对命中。LSP
-                  符号重命名优先用 <code>&lt;leader&gt;cr</code>。
-                </p>
-              </div>
-            </div>
-            <p class="sources">
-              <a
-                href="https://github.com/MagicDuck/grug-far.nvim/blob/11595bf747edc270bce2069d1020502ad4ae56cf/README.md"
-                >官方 README（锁定版本）</a
-              >
-              ·
-              <a
-                href="https://github.com/LazyVim/LazyVim/blob/c10948c50b18fae7f256433afdef09e432410480/lua/lazyvim/plugins/editor.lua"
-                >LazyVim 配置：lua/lazyvim/plugins/editor.lua</a
-              >
-            </p>
-            <p class="revision">LOCK 11595bf747ed</p>
+          <article class="plugin" id="plugin-grug-far-nvim" data-plugin="grug-far.nvim">
+            <header class="plugin-heading"><h3>grug-far.nvim</h3><span class="state">已禁用</span></header>
+            <p class="feature">已移除跨文件搜索替换能力及其命令、快捷键。项目搜索使用 fzf-lua，当前文件替换使用原生 :s 或 :%s。</p>
+            <p class="sources"><a href="../lua/plugins/editor/grug_far.lua">禁用配置</a></p>
           </article>
           <article
             class="plugin"
