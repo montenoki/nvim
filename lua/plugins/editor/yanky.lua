@@ -8,8 +8,19 @@ return {
             mode = { "n", "x" },
             desc = "复制历史",
         },
-        -- 可视模式使用原生替换，普通模式仍由 Yanky 提供粘贴和历史切换。
-        { "p", false, mode = "x" },
-        { "P", false, mode = "x" },
+        -- 交换可视模式的 p/P：p 保留复制内容，P 收取被替换的文字。
+        -- 两者均接入 Yanky 粘贴高亮和历史切换；普通模式保持默认行为。
+        {
+            "p",
+            "<Plug>(YankyPutBefore)",
+            mode = "x",
+            desc = "替换选区（保留复制内容）",
+        },
+        {
+            "P",
+            "<Plug>(YankyPutAfter)",
+            mode = "x",
+            desc = "替换选区（收取被替换内容）",
+        },
     },
 }

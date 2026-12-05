@@ -31,9 +31,6 @@ map({ "n", "x" }, "c", '"_c', { desc = "修改文本（保留复制内容）" })
 map("n", "C", '"_C', { desc = "修改到行尾（保留复制内容）" })
 map("x", "C", '"_C', { desc = "修改选中行（保留复制内容）" })
 
--- 选中文字后使用原生 P 替换，保留原来复制的内容。
-map("x", "p", "P", { desc = "替换选区（保留复制内容）" })
-
 -- 文件位置：复制到系统剪贴板，不使用状态栏中为显示而缩短的路径。
 local function copy_file_location(kind)
     local name = vim.api.nvim_buf_get_name(0)
